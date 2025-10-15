@@ -20,7 +20,7 @@
         list.innerHTML = "";
         data.projects.forEach(idea => {
           const li = document.createElement("li");
-          li.innerHTML = `<strong>${idea.name}</strong> — ${idea.description}`;
+          li.innerHTML = `<strong>${idea.name}</strong> — ${idea.description} — ${idea.difficulty}`;
           list.appendChild(li);
         });
       })
