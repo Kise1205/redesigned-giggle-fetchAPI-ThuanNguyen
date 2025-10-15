@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fetch API Demo – Web App Ideas</title>
+</head>
+<body>
+  <h1>✨ Web App Idea Explorer</h1>
+  <ul id="appIdeas">
+    <li>Loading ideas...</li>
+  </ul>
+
+  <script>
+    // Fetch static JSON data
+    fetch("appIdeas.json")
+      .then(response => response.json())
+      .then(data => {
+        const list = document.getElementById("appIdeas");
+        list.innerHTML = "";
+        data.projects.forEach(idea => {
+          const li = document.createElement("li");
+          li.innerHTML = `<strong>${idea.name}</strong> — ${idea.description}`;
+          list.appendChild(li);
+        });
+      })
+      .catch(error => {
+        console.error("Error fetching app ideas:", error);
+        document.getElementById("appIdeas").innerHTML =
+          "<li>⚠️ Failed to load app ideas.</li>";
+      });
+  </script>
+</body>
+</html>

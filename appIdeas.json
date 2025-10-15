@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2025-10-15",
+  "audience": "Beginner to intermediate web development class",
+  "projects": [
+    {
+      "id": "habitlink",
+      "name": "HabitLink",
+      "description": "Track daily habits and visualize your progress with streak charts.",
+      "difficulty": "Beginner",
+      "tags": ["productivity", "tracker"],
+      "stackSuggestions": "HTML, CSS, JS with LocalStorage",
+      "coreFeatures": ["Add habits", "Check in daily", "View streak stats"],
+      "stretchGoals": ["Push reminders", "Share streaks with friends"],
+      "learningOutcomes": ["Local storage", "DOM updates", "Responsive UI"],
+      "estimatedTimeHours": 8
+    },
+    {
+      "id": "recipevault",
+      "name": "RecipeVault",
+      "description": "Save, categorize, and search recipes in your personal cookbook.",
+      "difficulty": "Beginner",
+      "tags": ["food", "crud"],
+      "stackSuggestions": "React or Vanilla JS; optional Firebase",
+      "coreFeatures": ["Add recipes", "Filter by category", "Search bar"],
+      "stretchGoals": ["Upload images", "Import from URL"],
+      "learningOutcomes": ["CRUD basics", "Event handling", "Flexbox layout"],
+      "estimatedTimeHours": 10
+    },
+    {
+      "id": "moodmap",
+      "name": "MoodMap",
+      "description": "A mood tracker that visualizes how your emotions change over time.",
+      "difficulty": "Intermediate",
+      "tags": ["wellness", "charts", "tracker"],
+      "stackSuggestions": "React + Chart.js",
+      "coreFeatures": ["Daily mood log", "Mood calendar", "Statistics view"],
+      "stretchGoals": ["Journal entries", "Color themes", "Export data"],
+      "learningOutcomes": ["Chart integration", "Form design", "Data storage"],
+      "estimatedTimeHours": 12
+    },
+    {
+      "id": "studyroom",
+      "name": "StudyRoom",
+      "description": "Virtual study groups where students share tasks and track focus time.",
+      "difficulty": "Intermediate",
+      "tags": ["education", "community"],
+      "stackSuggestions": "Next.js + Node.js backend",
+      "coreFeatures": ["Join groups", "Timer", "Shared goals"],
+      "stretchGoals": ["Voice chat", "Pomodoro integration"],
+      "learningOutcomes": ["Auth basics", "Realtime updates", "Timers"],
+      "estimatedTimeHours": 16
+    },
+    {
+      "id": "planwise",
+      "name": "PlanWise",
+      "description": "A goal planner that breaks long-term goals into smaller milestones.",
+      "difficulty": "Beginner",
+      "tags": ["productivity", "planning"],
+      "stackSuggestions": "Svelte or React",
+      "coreFeatures": ["Add goals", "Milestone tracker", "Progress meter"],
+      "stretchGoals": ["Sync with Google Calendar", "Export summary"],
+      "learningOutcomes": ["Form inputs", "State updates", "UI feedback"],
+      "estimatedTimeHours": 9
+    },
+    {
+      "id": "soundscape",
+      "name": "SoundScape",
+      "description": "Relaxation app that mixes ambient sounds and music to help users focus or sleep.",
+      "difficulty": "Intermediate",
+      "tags": ["audio", "wellness"],
+      "stackSuggestions": "React + Web Audio API",
+      "coreFeatures": ["Select sound mixes", "Adjust volume per track", "Save presets"],
+      "stretchGoals": ["Timer", "Custom uploads"],
+      "learningOutcomes": ["Media handling", "Sliders and controls", "Event listeners"],
+      "estimatedTimeHours": 14
+    },
+    {
+      "id": "fitroute",
+      "name": "FitRoute",
+      "description": "Plan walking or jogging routes and log your workouts with maps.",
+      "difficulty": "Advanced",
+      "tags": ["maps", "fitness"],
+      "stackSuggestions": "Next.js + Leaflet API",
+      "coreFeatures": ["Map routes", "Log distance", "Weekly summary"],
+      "stretchGoals": ["Route sharing", "GPS integration"],
+      "learningOutcomes": ["Map APIs", "Geo data", "Responsive layout"],
+      "estimatedTimeHours": 20
+    },
+    {
+      "id": "plantpal",
+      "name": "PlantPal",
+      "description": "Keep track of your plants' watering and sunlight needs.",
+      "difficulty": "Beginner",
+      "tags": ["lifestyle", "tracker"],
+      "stackSuggestions": "Vanilla JS; LocalStorage",
+      "coreFeatures": ["Add plants", "Water reminders", "Plant photos"],
+      "stretchGoals": ["Weather API link", "Custom alerts"],
+      "learningOutcomes": ["Data storage", "Conditional styling", "Timers"],
+      "estimatedTimeHours": 8
+    },
+    {
+      "id": "artboard",
+      "name": "ArtBoard",
+      "description": "Collaborative drawing board that saves sketches in real time.",
+      "difficulty": "Advanced",
+      "tags": ["creative", "realtime"],
+      "stackSuggestions": "Node.js + Canvas API + WebSockets",
+      "coreFeatures": ["Draw on canvas", "Multi-user updates", "Undo/redo"],
+      "stretchGoals": ["Save as image", "Custom brushes"],
+      "learningOutcomes": ["Canvas API", "Realtime data", "Event-driven design"],
+      "estimatedTimeHours": 24
+    },
+    {
+      "id": "quizcraft",
+      "name": "QuizCraft",
+      "description": "Create and play quizzes with instant feedback and scoring.",
+      "difficulty": "Intermediate",
+      "tags": ["education", "quiz"],
+      "stackSuggestions": "React or Vue; optional backend for saving results",
+      "coreFeatures": ["Create quiz", "Take quiz", "View score"],
+      "stretchGoals": ["Timed mode", "Leaderboard"],
+      "learningOutcomes": ["Form validation", "Dynamic rendering", "State logic"],
+      "estimatedTimeHours": 12
+    }
+  ]
+}
